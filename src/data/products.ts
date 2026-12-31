@@ -5,11 +5,16 @@ import {
   ShapeKind,
 } from '../types/studio';
 
+import coastal from '../assets/images/template_coastal_morning_1798734883656.jpg';
+import botanical from '../assets/images/template_botanical_fern_1798734884517.jpg';
+import peaks from '../assets/images/template_misty_peaks_1798734884517.jpg';
+import wildflower from '../assets/images/template_wildflower_linen_1798734884066.jpg';
+
 export const TEMPLATE_IMAGES = {
-  coastal: '/src/assets/images/template_coastal_morning_1798734883656.jpg',
-  botanical: '/src/assets/images/template_botanical_fern_1798734884517.jpg',
-  peaks: '/src/assets/images/template_misty_peaks_1798734884517.jpg',
-  wildflower: '/src/assets/images/template_wildflower_linen_1798734884066.jpg',
+  coastal,
+  botanical,
+  peaks,
+  wildflower,
 } as const;
 
 export const PRODUCTS: Record<ProductType, ProductSpec> = {
