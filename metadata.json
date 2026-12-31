@@ -1,0 +1,6 @@
+{
+  "name": "Form & Keepsake",
+  "description": "A bespoke gifting customization studio with a Canva-style design workspace, ephemeral session-based photo privacy, real-time 3D rendering, and AR preview for photoframes, mugs, and pillows.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
